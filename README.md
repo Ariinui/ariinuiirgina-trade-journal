@@ -1,0 +1,1 @@
+# ariinuiirgina-trade-journal
